@@ -9,7 +9,7 @@
 ╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝
 ```
 
-### Full-Stack Developer · Server Admin · Content Creator
+### Full-Stack Developer · Server Admin · Game Server Host · Content Creator
 
 [![YouTube](https://img.shields.io/badge/YouTube-@sorac-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@sorac)
 [![Kekocity](https://img.shields.io/badge/Proyecto-Kekocity.es-6366f1?style=flat-square&logo=globe&logoColor=white)](https://kekocity.es)
@@ -26,6 +26,8 @@ Desarrollador apasionado por construir soluciones reales: desde aplicaciones web
 - 🧠 **CTO & Fundador** de [Kekocity](https://kekocity.es) — comunidad virtual con historia desde 2004
 - 🌐 Enfocado en **desarrollo web moderno** con Next.js, React, NestJS y Laravel
 - 🖥️ Amplia experiencia administrando **servidores VPS** con Linux, Nginx y Cloudflare
+- 🎮 Gestión de **servidores de juegos** con Pterodactyl Panel y AntiGravity (Java)
+- 🤖 Desarrollo de **bots y scripts** en Python y JavaScript
 - 🗄️ Gestión de bases de datos **MySQL** y flujos de trabajo en producción
 - 📚 Me gusta **compartir conocimiento** y ayudar a otros devs en configuración y arquitectura real
 - 🎥 Creo contenido en **[YouTube @sorac](https://youtube.com/@sorac)** sobre tecnología, código y servidores
@@ -53,6 +55,13 @@ Desarrollador apasionado por construir soluciones reales: desde aplicaciones web
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![AntiGravity](https://img.shields.io/badge/AntiGravity-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### 🎮 Panel & Game Hosting
+
+![Pterodactyl](https://img.shields.io/badge/Pterodactyl-Panel-37b24d?style=for-the-badge&logo=pterodactyl&logoColor=white)
+![Java](https://img.shields.io/badge/Java-Servers-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Bots%20%26%20Scripts-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### 🏗️ Infraestructura & DevOps
 
