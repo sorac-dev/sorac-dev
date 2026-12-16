@@ -1,124 +1,123 @@
+
 <div align="center">
 
-```
-███████╗ ██████╗ ██████╗  █████╗  ██████╗
-██╔════╝██╔═══██╗██╔══██╗██╔══██╗██╔════╝
-███████╗██║   ██║██████╔╝███████║██║
-╚════██║██║   ██║██╔══██╗██╔══██║██║
-███████║╚██████╔╝██║  ██║██║  ██║╚██████╗
-╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝
-```
+# SORAC
 
-### Full-Stack Developer · Server Admin · Game Server Host · Content Creator
+**Software Developer · Infrastructure · Digital Products**
 
-[![YouTube](https://img.shields.io/badge/YouTube-@sorac-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@sorac)
-[![Kekocity](https://img.shields.io/badge/Proyecto-Kekocity.es-6366f1?style=flat-square&logo=globe&logoColor=white)](https://kekocity.es)
-[![Profile Views](https://komarev.com/ghpvc/?username=sorac&color=6366f1&style=flat-square)](https://github.com/sorac)
+Building software, managing infrastructure and turning ideas into production-ready systems.
+
+[Website](https://sorac.dev/) · [KekoCity](https://kekocity.es/) · [YouTube](https://youtube.com/@sorac)
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre Mí
+## About
 
-Desarrollador apasionado por construir soluciones reales: desde aplicaciones web modernas hasta infraestructura de servidores bien configurada. Me muevo entre el frontend y el backend con comodidad, y disfruto tanto escribir código limpio como optimizar entornos Linux.
+I'm a full-stack software developer based in Colombia, focused on building, maintaining and scaling digital products.
 
-- 🧠 **CTO & Fundador** de [Kekocity](https://kekocity.es) — comunidad virtual con historia desde 2004
-- 🌐 Enfocado en **desarrollo web moderno** con Next.js, React, NestJS y Laravel
-- 🖥️ Amplia experiencia administrando **servidores VPS** con Linux, Nginx y Cloudflare
-- 🎮 Gestión de **servidores de juegos** con Pterodactyl Panel y AntiGravity (Java)
-- 🤖 Desarrollo de **bots y scripts** en Python y JavaScript
-- 🗄️ Gestión de bases de datos **MySQL** y flujos de trabajo en producción
-- 📚 Me gusta **compartir conocimiento** y ayudar a otros devs en configuración y arquitectura real
-- 🎥 Creo contenido en **[YouTube @sorac](https://youtube.com/@sorac)** sobre tecnología, código y servidores
-- 🚀 Siempre aprendiendo y explorando herramientas que mejoren mis proyectos
+My work covers business applications, real-time systems, automation, web platforms and server infrastructure. I approach development from both the application and infrastructure perspectives, with an emphasis on security, performance and maintainability.
+
+Currently leading the development and technical operations of **[KekoCity](https://kekocity.es/)**, a virtual community with a history dating back to 2004.
+
+## Areas of expertise
+
+| Domain | Focus |
+| :--- | :--- |
+| Software Engineering | Full-stack applications, REST APIs and backend architecture |
+| Business Software | SaaS platforms, management systems and financial applications |
+| Real-time Systems | WebSockets, multiplayer environments and event-driven applications |
+| Infrastructure | Linux servers, reverse proxies, networking and deployments |
+| Automation | Bots, integrations, scripts and automated workflows |
+| Artificial Intelligence | AI integrations, conversational systems and RAG |
+
+## Technology stack
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript)
+![PHP](https://img.shields.io/badge/PHP-18181b?style=flat-square&logo=php)
+![Python](https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python)
+![Java](https://img.shields.io/badge/Java-18181b?style=flat-square&logo=openjdk)
+![C++](https://img.shields.io/badge/C++-18181b?style=flat-square&logo=cplusplus)
+
+**Frameworks & Runtime**
+
+![Next.js](https://img.shields.io/badge/Next.js-18181b?style=flat-square&logo=nextdotjs)
+![React](https://img.shields.io/badge/React-18181b?style=flat-square&logo=react)
+![Vue.js](https://img.shields.io/badge/Vue.js-18181b?style=flat-square&logo=vuedotjs)
+![NestJS](https://img.shields.io/badge/NestJS-18181b?style=flat-square&logo=nestjs)
+![Laravel](https://img.shields.io/badge/Laravel-18181b?style=flat-square&logo=laravel)
+![Node.js](https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=nodedotjs)
+
+**Data & Infrastructure**
+
+![MySQL](https://img.shields.io/badge/MySQL-18181b?style=flat-square&logo=mysql)
+![Prisma](https://img.shields.io/badge/Prisma-18181b?style=flat-square&logo=prisma)
+![Linux](https://img.shields.io/badge/Linux-18181b?style=flat-square&logo=linux)
+![Nginx](https://img.shields.io/badge/Nginx-18181b?style=flat-square&logo=nginx)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-18181b?style=flat-square&logo=cloudflare)
+![Apache](https://img.shields.io/badge/Apache-18181b?style=flat-square&logo=apache)
+![Git](https://img.shields.io/badge/Git-18181b?style=flat-square&logo=git)
+
+## Selected projects
+
+### [KekoCity](https://kekocity.es/)
+
+Virtual multiplayer community with a history dating back to 2004.
+
+Responsible for its ongoing software development, infrastructure, technical operations and product evolution.
+
+`Virtual World` `Real-time Systems` `Infrastructure`
+
+### [Nexora Finances](https://github.com/sorac-dev/nexora-finances)
+
+Software project focused on financial management.
+
+`TypeScript` `Financial Software`
+
+### [Pharmacy Tickets](https://github.com/sorac-dev/pharmacy-tickets)
+
+Ticket management system for pharmacy-related operations.
+
+`PHP` `Business Software`
+
+### [Gestión Inmuebles](https://github.com/sorac-dev/gestion-inmuebles)
+
+Web project focused on real estate management.
+
+`Web Development` `Management Software`
+
+## Open source
+
+| Repository | Description |
+| :--- | :--- |
+| [mvc-php](https://github.com/sorac-dev/mvc-php) | PHP MVC architecture and structured CRUD operations using PDO. |
+| [katrix-socket](https://github.com/sorac-dev/katrix-socket) | Modified Socket.IO implementation. |
+| [bot-samp-python](https://github.com/sorac-dev/bot-samp-python) | Account verification and community moderation automation. |
+| [confesiones-anonimas](https://github.com/sorac-dev/confesiones-anonimas) | Open-source anonymous confession platform. |
+| [gbd-sys](https://github.com/sorac-dev/gbd-sys) | Academic payment management system. |
+| [daily-experience](https://github.com/sorac-dev/daily-experience) | Experimental social platform for sharing opinions. |
+
+## Engineering principles
+
+- Security and privacy by design.
+- Maintainable and scalable architecture.
+- Performance-conscious development.
+- Reliable infrastructure and deployments.
+- Practical solutions to real problems.
+- Continuous learning and improvement.
+
+## Contact
+
+For professional inquiries, collaborations and software development projects, visit my personal website.
+
+**[sorac.dev](https://sorac.dev/)**
 
 ---
-
-## 🛠️ Stack Tecnológico
-
-### 🔤 Lenguajes
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 🧩 Frameworks & Librerías
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![AntiGravity](https://img.shields.io/badge/AntiGravity-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-
-### 🎮 Panel & Game Hosting
-
-![Pterodactyl](https://img.shields.io/badge/Pterodactyl-Panel-37b24d?style=for-the-badge&logo=pterodactyl&logoColor=white)
-![Java](https://img.shields.io/badge/Java-Servers-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Bots%20%26%20Scripts-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### 🏗️ Infraestructura & DevOps
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![VPS](https://img.shields.io/badge/VPS-Hosting-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
-
-### 🗄️ Bases de Datos & Herramientas
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![phpMyAdmin](https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-## 📊 Estadísticas de GitHub
 
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sorac&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sorac&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=sorac&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 🌐 Proyectos Destacados
-
-| Proyecto | Descripción | Stack |
-|----------|-------------|-------|
-| 🏙️ [Kekocity.es](https://kekocity.es) | Comunidad virtual activa desde 2004 | PHP · MySQL · Linux · Nginx |
-| 📺 [@sorac](https://youtube.com/@sorac) | Canal de YouTube sobre tech, código y servidores | — |
-
----
-
-## 📬 Contacto
-
-<div align="center">
-
-¿Tienes un proyecto, quieres colaborar, o simplemente aprender sobre servidores y arquitectura real?
-
-**¡No dudes en escribirme!** Siempre abierto a compartir lo que sé 🙌
-
-[![YouTube](https://img.shields.io/badge/YouTube-@sorac-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@sorac)
-[![Kekocity](https://img.shields.io/badge/🌐_Kekocity.es-Visitar-6366f1?style=for-the-badge)](https://kekocity.es)
-
-</div>
-
----
-
-<div align="center">
-<sub>⚡ Siempre construyendo, siempre aprendiendo</sub>
+<sub>SORAC — Software, infrastructure and digital products.</sub>
 </div>
